@@ -11,3 +11,4 @@ INSERT INTO clients (name, email, phone, company)
 VALUES
   ('Иван Петров', 'ivan@example.com', '+79001234567', 'Компания 1'),
   ('Анна Сидорова', 'anna@example.com', '+79007654321', 'Компания 2');
+ON CONFLICT (email) DO NOTHING;
